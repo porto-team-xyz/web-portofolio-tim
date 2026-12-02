@@ -29,7 +29,7 @@ Terima kasih sudah berkontribusi di **Web Portofolio Tim**. Dokumen ini adalah a
 
 ## 2. Menyiapkan Lingkungan Kerja
 
-**Versi yang dipakai tim** (samakan agar tidak ada masalah "di laptopku jalan"):
+**Versi yang dipakai tim** (samakan agar tidak ada masalah "di laptopku ga jalan"):
 
 | Tool | Versi |
 |---|---|

@@ -9,5 +9,5 @@ Route::get('/kontak', [KontakController::class, 'index'])->name('kontak.index');
 Route::post('/kontak', [KontakController::class, 'store'])->name('kontak.store');
 
 
-// route untuk halaman test
-Route::get('/', function () {return view('test');});
+// route untuk halaman index
+Route::view('/', 'home')->name('home');

@@ -1,6 +1,133 @@
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap');
 @import 'tailwindcss';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 @source '../**/*.blade.php';
 @source '../**/*.js';
+
+
+/* utility class */
+@theme {
+  /* ---- Warna ---- */
+  --color-night: #070B16;                         /* bg-night */
+  --color-fg: #F1F5F9;                            /* text-fg */
+  --color-fg-soft: #CBD5E1;                       /* text-fg-soft */
+  --color-fg-muted: #94A3B8;                      /* text-fg-muted */
+
+  --color-accent: #22D3EE;                        /* bg-accent, text-accent */
+  --color-accent-hover: #67E8F9;                  /* hover:bg-accent-hover */
+  --color-on-accent: #04111A;                     /* text-on-accent */
+
+  --color-glass: rgb(255 255 255 / 0.07);         /* bg-glass */
+  --color-glass-soft: rgb(255 255 255 / 0.06);    /* bg-glass-soft */
+  --color-glass-border: rgb(255 255 255 / 0.15);  /* border-glass-border */
+
+  --color-glow-purple: #5B21B6;                   /* bg-glow-purple */
+  --color-glow-teal: #0E7490;                     /* bg-glow-teal */
+  --color-avatar-from: #312E81;                   /* from-avatar-from */
+  --color-avatar-to: #155E75;                     /* to-avatar-to */
+
+  /* ---- Font ---- */
+  --font-heading: 'Space Grotesk', sans-serif;    /* font-heading */
+  --font-body: 'Inter', sans-serif;               /* font-body */
+  --font-mono: 'JetBrains Mono', monospace;       /* font-mono (menimpa default) */
+
+  /* ---- Ukuran teks ---- */
+  --text-h1: 2.875rem;                            /* text-h1 */
+  --text-h1--line-height: 1.1;
+  --text-h2: 2.5rem;                              /* text-h2 */
+  --text-h2--line-height: 1.15;
+  --text-h3: 1.375rem;                            /* text-h3 */
+  --text-h3--line-height: 1.3;
+
+  /* ---- Radius ---- */
+  --radius-control: 12px;                         /* rounded-control (tombol, input) */
+  --radius-card: 20px;                            /* rounded-card */
+  --radius-banner: 28px;                          /* rounded-banner */
+
+  /* ---- Shadow & blur ---- */
+  --shadow-glass: 0 8px 32px rgb(0 0 0 / 0.35);   /* shadow-glass */
+  --blur-glass: 16px;                             /* backdrop-blur-glass */
+
+  /* ---- Layout ---- */
+  --container-site: 72.5rem;                      /* max-w-site (1160px) */
+  --spacing-section: 6.25rem;                     /* py-section, mt-section, dll */
+}
+
+/* BASE */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* anchor tidak tertutup navbar sticky */
+  }
+  body {
+    @apply bg-night text-fg font-body antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-heading text-fg;
+  }
+  a {
+    @apply text-fg-soft transition-colors hover:text-accent;
+  }
+  input, textarea {
+    @apply min-h-11 w-full rounded-control border border-glass-border bg-glass-soft p-3.5 text-fg;
+  }
+  input:focus-visible, textarea:focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+/*CUSTOM UTILITY*/
+@utility glass {
+  background: var(--color-glass);
+  backdrop-filter: blur(var(--blur-glass));
+  -webkit-backdrop-filter: blur(var(--blur-glass));
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-glass);
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+@utility tag {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--color-fg-soft);
+  border: 1px solid var(--color-glass-border);
+  border-radius: 999px;
+  padding: 0.25rem 0.625rem;
+}
+
+@utility btn {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.875rem 1.625rem;
+  border-radius: var(--radius-control);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@utility btn-primary {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  &:hover { background: var(--color-accent-hover); color: var(--color-on-accent); }
+}
+
+@utility btn-ghost {
+  background: var(--color-glass);
+  border: 1px solid var(--color-glass-border);
+  color: var(--color-fg);
+}
+
+/* Fallback jika browser tidak mendukung backdrop-filter */
+@supports not (backdrop-filter: blur(1px)) {
+  .glass { background: rgb(20 26 44 / 0.9); }
+}

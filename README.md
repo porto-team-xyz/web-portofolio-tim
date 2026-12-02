@@ -31,3 +31,17 @@ Fitur yang telah dikembangkan:
 - Pesan kesalahan dan input sebelumnya berhasil ditampilkan kembali.
 - Notifikasi sukses berhasil ditampilkan.
 - saat sudah mengirim pesan kedua kalinya itu akan ada notif limit selama 5 jam
+
+
+### Wildan frontend layout, navbar dan footer
+### status: selesai
+
+-membuat tampilan kerangka layout mengunakan metode component (components/layout.blade.php)
+-membuat component navbar untuk melengkapi layout.blade.php (navbar.blade.php)
+-membuat footer untuk melengkapi file layout.blade.php (footer.blade.php)
+-membuat file home sebagai file index yang menampung menarik semua component pda layout (home.blade.php)
+-merubah route di web.php
+-membuat code utility custom, class utility dan base di app.css
+-app.js untuk pemanis pada website portofolio
+### pengujin manual
+membukan php artisan se dan melihat struktur website yang sudah tampil halaman index yang terdpat navbar, section dummy, footer dan mencoba animasi pada mode mobile: hamburger, dan down pd menu mobile 
