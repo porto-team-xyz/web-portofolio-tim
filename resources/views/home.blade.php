@@ -1,17 +1,16 @@
 <x-layout>
-    <section id="home">
-        <h1>home</h1>
-    </section>
+    
+    <x-sections.hero/>
 
-    <section id="tim">
+    <section id="tim" class="px-6 mx-auto max-w-site py-section">
         <h2>tim</h2>
     </section>
 
-    <section id="proyek">
+    <section id="proyek" class="px-6 mx-auto max-w-site py-section">
         <h3>proyek</h3>
     </section>
 
-    <section id="kontak">
+    <section id="kontak" class="px-6 mx-auto max-w-site py-section">
         <h4>kontak</h4>
     </section>
 </x-layout>

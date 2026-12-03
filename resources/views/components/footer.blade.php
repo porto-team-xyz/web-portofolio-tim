@@ -1,6 +1,6 @@
 @php
     $links = [
-        ['label' => 'Home',   'id' => 'home'],
+        ['label' => 'Hero',   'id' => 'hero'],
         ['label' => 'Tim',    'id' => 'tim'],
         ['label' => 'Proyek', 'id' => 'proyek'],
         ['label' => 'Kontak', 'id' => 'kontak'],

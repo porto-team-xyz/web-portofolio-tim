@@ -54,6 +54,11 @@
   /* ---- Layout ---- */
   --container-site: 72.5rem;                      /* max-w-site (1160px) */
   --spacing-section: 6.25rem;                     /* py-section, mt-section, dll */
+
+  /* animation opening */
+  --animate-fade-up: fade-up 3s ease-out backwards;
+  --animate-fade-down: fade-down 4s ease-out backwards;
+  --animate-fade-left: fade-left 5s ease-out backwards;
 }
 
 /* BASE */
@@ -61,7 +66,10 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem; /* anchor tidak tertutup navbar sticky */
+    scrollbar-width: thin;
+    scrollbar-color: rgb(255 255 255 / 0.2) var(--color-night);
   }
+
   body {
     @apply bg-night text-fg font-body antialiased;
   }
@@ -93,7 +101,6 @@
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--color-accent);
 }
 
@@ -130,4 +137,14 @@
 /* Fallback jika browser tidak mendukung backdrop-filter */
 @supports not (backdrop-filter: blur(1px)) {
   .glass { background: rgb(20 26 44 / 0.9); }
+}
+
+@keyframes fade-up{
+  from{opacity:0; translate:0 24px}
+}
+@keyframes fade-down{
+  from{opacity:0; translate:0 -24px}
+}
+@keyframes fade-left{
+  from{opacity:0; translate:24px 0}
 }

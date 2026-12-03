@@ -1,18 +1,21 @@
-// const toggle = document.getElementById('nav-toggle');
-// const menu = document.getElementById('mobile-menu');
 
-// toggle?.addEventListener('click', () => {
-//     const isHidden = menu.classList.toggle('hidden');
-//     toggle.setAttribute('aria-expanded', String(!isHidden));
-// })
+// ---- Hamburger menu ----
+const toggle = document.getElementById('nav-toggle');
+const menu = document.getElementById('mobile-menu');
 
-// // hidded menu ketika click navigasi
-// menu?.querySelectorAll('a').forEach((a) => {
-//     a.addEventListener('click', ()=>{
-//         menu.classList.add('hidden');
-//         toggle.setAttribute('aria-expanded', 'false');
-//     });
-// });
+function setMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+}
+
+toggle?.addEventListener('click', () => {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+});
+
+// tutup menu jika navigasi di tekan
+menu?.querySelectorAll('a').forEach((a) => {
+    a.addEventListener('click', () => setMenu(false));
+});
 
 // scrollspy links aktif ketika di halaman section
 // const navlinks = document.querySelectorAll('[data-nav-link]');
@@ -33,20 +36,3 @@
 //     { rootMargin: "-45% 0px -50% 0px" },
 // );
 // sections.forEach((section) => observer.observe(section));
-
-// ---- Hamburger menu ----
-const toggle = document.getElementById('nav-toggle');
-const menu = document.getElementById('mobile-menu');
-
-function setMenu(open) {
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
-}
-
-toggle?.addEventListener('click', () => {
-    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
-});
-
-menu?.querySelectorAll('a').forEach((a) => {
-    a.addEventListener('click', () => setMenu(false));
-});

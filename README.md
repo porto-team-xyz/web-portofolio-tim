@@ -45,3 +45,16 @@ Fitur yang telah dikembangkan:
 -app.js untuk pemanis pada website portofolio
 ### pengujin manual
 membukan php artisan se dan melihat struktur website yang sudah tampil halaman index yang terdpat navbar, section dummy, footer dan mencoba animasi pada mode mobile: hamburger, dan down pd menu mobile 
+
+
+### wildan frontend hero section 
+### status : done
+-menambah animation theme
+-membuat folder sections dan file hero untuk section hero
+-merapikan app.js
+-edit link section home menjadi hero pada file navbar & footer
+-membuat folder images di public dan mengisi gambar tim di section hero
+### pengujian 
+-menguji opening animation ketika setalah memuat halaman hero
+-uji coba link tag a pada 2 btn di hero 
+-uji coba tampilan mobile
