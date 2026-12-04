@@ -7,7 +7,7 @@
     ]
 @endphp
 
-<header class="sticky top-0 z-50 px-4 pt-4 motion-safe:animate-fade-down">
+<header data-anim class="sticky top-0 z-50 px-4 pt-4 motion-safe:animate-fade-down">
     <nav class="max-w-site mx-auto flex flex-wrap items-center justify-between gap-x-4 rounded-3xl border border-glass-border bg-glass px-6 py-3 shadow-glass backdrop-blur-glass md:rounded-xl">
         {{-- tittle --}}
         <a href="{{ route('home') }}#home" class="font-heading font-bold text-fg text-xl">CodeUnity<span class="text-accent">.</span></a>

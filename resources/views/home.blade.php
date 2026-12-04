@@ -2,9 +2,7 @@
     
     <x-sections.hero/>
 
-    <section id="tim" class="px-6 mx-auto max-w-site py-section">
-        <h2>tim</h2>
-    </section>
+    <x-sections.tim/>
 
     <section id="proyek" class="px-6 mx-auto max-w-site py-section">
         <h3>proyek</h3>

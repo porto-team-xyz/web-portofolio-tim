@@ -56,9 +56,9 @@
   --spacing-section: 6.25rem;                     /* py-section, mt-section, dll */
 
   /* animation opening */
-  --animate-fade-up: fade-up 3s ease-out backwards;
-  --animate-fade-down: fade-down 4s ease-out backwards;
-  --animate-fade-left: fade-left 5s ease-out backwards;
+  --animate-fade-up: fade-up 0.9s ease-out backwards;
+  --animate-fade-down: fade-down 1s ease-out backwards;
+  --animate-fade-left: fade-left 2s ease-out backwards;
 }
 
 /* BASE */
@@ -148,3 +148,10 @@
 @keyframes fade-left{
   from{opacity:0; translate:24px 0}
 }
+/* Animasi ditahan sampai elemen masuk layar */
+[data-anim] {
+  animation-play-state: paused;
+}
+[data-anim].in-view {
+  animation-play-state: running;
+}  

@@ -58,3 +58,26 @@ membukan php artisan se dan melihat struktur website yang sudah tampil halaman i
 -menguji opening animation ketika setalah memuat halaman hero
 -uji coba link tag a pada 2 btn di hero 
 -uji coba tampilan mobile
+
+### wildan frontend tim section
+### status : done
+-membuat file `tim.blade.php` untuk content dari section tim
+-merubah code section id tim di `home.blade.php` menjadi blade component untuk section tim
+-membuat array assoc untuk card profile anggota tim 
+-membuat looping `foreach` untuk menampilkan semua data dari array pada tag php
+-mengambil data array menggunakan blade echo statment untuk xss protection
+### update branch sebelumnya 
+## branch feature/layout-navbar-footer
+-memperbaiki scrollspy fitu dengan 3 typo yang membuat fitur tidak jalan
+-menambah class pada `navbar.blade.php` untuk fitur ux animation
+-menambah atribut data-anim untuk tag yang dii animasikan 
+## branch feature/hero-section
+-memperbaiki class ux animation pada tag yang di animasikan
+-menambah attribute data-anim untuk tag yang di animasikan
+-menambah fitur scroll on animation di `app.js`
+-menambah animation state controller pada `app.css` supaya animasi bisa di control oleh js
+
+### uji coba
+-jalankan `php artisan ser` buka web dengan port 8000
+-scroll ke section tim dan mencoba hover, animation dan srollspy
+-klik link sosmed yang belum di berikan link tujuan tetapi berhasil mambuat halaman baru karena ada value attribute _blank
