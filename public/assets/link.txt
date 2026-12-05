@@ -1,8 +1,12 @@
-ig yaza = https://www.instagram.com/syahrezamusllim?gwpx=MXJrb2kyYjNjZG40cg==
+ig yaza = https://www.instagram.com/yazagmng?fqnt=MThpOTlqbGVwd3k4cw==
 github yaza = https://github.com/yazasyahreza
+tiktok yaza = tiktok.com/@yaza_syhrz
 
 ig ridho = https://www.instagram.com/n_rdho_?fqnt=MTF4YXlueW9tcW1ndg==
 github ridho = https://github.com/NRidho05
+tiktok ridho = https://www.tiktok.com/@rdhoo_275?_r=1&_t=ZS-9BoFwTVFBsS
 
 ig wildan = https://www.instagram.com/wdanz_?cnvx=MTNibmx3YmFjdHQxOA==
 github wildan = https://github.com/W-andcode
+tiktok wildan = https://www.tiktok.com/@wydn.do?_r=1&_t=ZS-9BoFaLowWsz
+project wildan = https://github.com/W-andcode/Jumpa_camat

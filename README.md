@@ -8,7 +8,7 @@
 
 ---
 
-### Menyiapkan Konten & Dokumen - YAZA
+### Menyiapkan Konten - YAZA
 
 **CONTRIBUTING.md**
 berisi panduan & aturan yang dipakai dalam tim selama mengembangkan web porto tim
