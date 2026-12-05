@@ -26,6 +26,7 @@ berisi link media kita bertiga, yaitu ig dan github
 ### Fitur Kontak - RIDHO
 
 Fitur yang telah dikembangkan:
+
 - Membuat tampilan formulir kontak.
 - Mengimplementasikan route GET dan POST `/kontak`.
 - Mengimplementasikan `KontakController`.
@@ -40,7 +41,22 @@ Fitur yang telah dikembangkan:
 - tambahan fitur pesan ada fitur limitnya selama 5 jam dan menampilkan notif kalau pesan tidak masuk
 
 **Pengujian manual:**
+
 - Pengiriman pesan valid berhasil disimpan ke database.
 - Validasi pesan kurang dari 10 karakter berhasil ditolak.
 - Pesan kesalahan dan input sebelumnya berhasil ditampilkan kembali.
 - Notifikasi sukses berhasil ditampilkan.
+- saat sudah mengirim pesan kedua kalinya itu akan ada notif limit selama 5 jam
+
+### Frontend Layout, Navbar dan Footer - Wildan
+
+-membuat tampilan kerangka layout mengunakan metode component (components/layout.blade.php)
+-membuat component navbar untuk melengkapi layout.blade.php (navbar.blade.php)
+-membuat footer untuk melengkapi file layout.blade.php (footer.blade.php)
+-membuat file home sebagai file index yang menampung menarik semua component pda layout (home.blade.php)
+-merubah route di web.php
+-membuat code utility custom, class utility dan base di app.css
+-app.js untuk pemanis pada website portofolio
+
+**Pengujian manual:**
+membukan php artisan se dan melihat struktur website yang sudah tampil halaman index yang terdpat navbar, section dummy, footer dan mencoba animasi pada mode mobile: hamburger, dan down pd menu mobile
