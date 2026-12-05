@@ -1,6 +1,6 @@
 ig yaza = https://www.instagram.com/yazagmng?fqnt=MThpOTlqbGVwd3k4cw==
 github yaza = https://github.com/yazasyahreza
-tiktok yaza = tiktok.com/@yaza_syhrz
+tiktok yaza = https://tiktok.com/@yaza_syhrz
 
 ig ridho = https://www.instagram.com/n_rdho_?fqnt=MTF4YXlueW9tcW1ndg==
 github ridho = https://github.com/NRidho05
