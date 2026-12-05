@@ -48,6 +48,8 @@ Fitur yang telah dikembangkan:
 - Notifikasi sukses berhasil ditampilkan.
 - saat sudah mengirim pesan kedua kalinya itu akan ada notif limit selama 5 jam
 
+---
+
 ### Frontend Layout, Navbar dan Footer - Wildan
 
 -membuat tampilan kerangka layout mengunakan metode component (components/layout.blade.php)
@@ -60,3 +62,5 @@ Fitur yang telah dikembangkan:
 
 **Pengujian manual:**
 membukan php artisan se dan melihat struktur website yang sudah tampil halaman index yang terdpat navbar, section dummy, footer dan mencoba animasi pada mode mobile: hamburger, dan down pd menu mobile
+
+---
