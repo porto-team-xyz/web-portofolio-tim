@@ -10,7 +10,7 @@
             </div>
         </div>
         <div>
-            <img data-anim src="{{asset('images/tim.png')}}" alt="Karater tim" width="550" height="470" class="h-auto w-full motion-safe:animate-fade-down max-w-137.5 mask-[linear-gradient(#000_78%,transparent_97%)] [animation-delay:200ms]">
+            <img data-anim src="{{asset('assets/img/tim.webp')}}" alt="Karater tim" width="550" height="470" class="h-auto w-full motion-safe:animate-fade-down max-w-137.5 mask-[linear-gradient(#000_78%,transparent_97%)] [animation-delay:200ms]">
         </div>
     </div>
 </section>

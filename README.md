@@ -13,13 +13,8 @@
 **CONTRIBUTING.md**
 berisi panduan & aturan yang dipakai dalam tim selama mengembangkan web porto tim
 
----
-
 **public/assets/img**
 berisi konten gambar yang dibutuhkan porto seperti foto profil, banner, project, dan kebutuhan lainnya
-
-**public/asset/link.txt**
-berisi link media kita bertiga, yaitu ig dan github
 
 ---
 
