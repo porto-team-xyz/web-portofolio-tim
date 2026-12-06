@@ -8,7 +8,5 @@
         <h3>proyek</h3>
     </section>
 
-    <section id="kontak" class="px-6 mx-auto max-w-site py-section">
-        <h4>kontak</h4>
-    </section>
+    <x-sections.kontak/>
 </x-layout>
