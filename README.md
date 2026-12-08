@@ -100,3 +100,15 @@ membukan php artisan se dan melihat struktur website yang sudah tampil halaman i
 -klik link sosmed yang belum di berikan link tujuan tetapi berhasil mambuat halaman baru karena ada value attribute _blank
 
 ---
+
+### frontend sections project - wildan
+-Membuat file `project.blade.php` untuk section project
+-memperbarui file `home.blade.php` untuk menarik component project ke halaman index
+-membuat card project di dalam section project dengan kategori project anggota dan project bersama
+-membuat fitur filter pada `app.js` yang di gunakan kategori untuk mengelompokkan sesuai kategori project
+
+**Pengujian manual:**
+-jalankan php artisan ser 
+-membukan halaman `home.blade.php` scroll ke section project
+-mencoba fitur filter yang punya 4 kategori
+-akses beberapa link yang di tujukan pada setiap card pada section project
